@@ -1,5 +1,11 @@
 # Multi Tenant Saas 2
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build multi-tenant-saas-2 on Orunbase →](https://orunbase.com/baselines/multi-tenant-saas-2/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 `sourceplane/multi-tenant-saas-2` — a multi-tenant SaaS on Cloudflare Workers
 and Supabase Postgres, run as an [Orun](https://github.com/sourceplane/orun)
 component-native desired-state repo. Identity, organizations, projects, RBAC,
